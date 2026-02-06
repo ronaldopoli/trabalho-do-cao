@@ -1,0 +1,58 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Trabalho do Cão</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: #fff;
+}
+section {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+h1, h2 {
+  color: #facc15;
+}
+.btn {
+  background: #22c55e;
+  color: #000;
+  padding: 15px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 5px;
+}
+</style>
+</head>
+<body>
+
+<section>
+<h1>DOG WALKER PROFISSIONAL</h1>
+<p>Trabalho do Cão — Profissionalismo até os ossos</p>
+<a class="btn" href="https://wa.me/SEUNUMERO">WhatsApp</a>
+</section>
+
+<section>
+<h2>Passeio profissional muda o comportamento</h2>
+<p>Estímulo físico, mental e segurança para seu cão.</p>
+</section>
+
+<section>
+<h2>Educação e comportamento canino</h2>
+<p>Reforço positivo e respeito.</p>
+</section>
+
+<section>
+<h2>Seu cão merece cuidado profissional</h2>
+<a class="btn" href="https://wa.me/SEUNUMERO">Fale comigo</a>
+</section>
+
+</body>
+</html>
+https://wa.me/5511984052605
